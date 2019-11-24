@@ -29,5 +29,5 @@ The report includes the context in which the error appeared and a
 message about the style guide violation. In this case, black box is
 forbidden term and should not be used.
 
-(> Spelling)[]
+[Spell Checking>](4-Spell-Checking)
 
