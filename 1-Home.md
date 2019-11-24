@@ -43,4 +43,4 @@ Based on this output, you can edit your document to correct the
 reported issues. Error checking is described in detail in the
 following sections.
 
-[Command Checking >]()
+[Command Checking >](2-Command-Checking)
