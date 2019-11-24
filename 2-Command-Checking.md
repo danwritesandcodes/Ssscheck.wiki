@@ -103,4 +103,4 @@ SetConnectionRule  /horizontalValue /verticalValue /useValue /unsetValue /usePar
 WriteConnectionRules /setRegion /useFormat /useParam
 ```
 
-[Style Checking >]()
+[Style Checking >](3-Style-Checking)
