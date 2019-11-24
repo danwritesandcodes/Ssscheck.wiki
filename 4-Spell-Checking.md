@@ -21,8 +21,8 @@ removed from the list of misspelled words.
 As an example, consider the following text which contains spelling
 errors:
 
-> you can use the AutoGen **/startGUI** command to start the
-graphcal user interface
+> you can use the AutoGen /startGUI command to start the
+**graphcal** user interface
 
 The SssCheck tool generates the following spelling error report based
 on the example text. In this output, “6 ignored words” refers to the
