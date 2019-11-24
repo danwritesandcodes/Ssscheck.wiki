@@ -32,5 +32,5 @@ six words read from the IGNORE.txt file.
 Warning: Potential misspells (6 ignored words):
   graphcal
 ```
-[Developer Notes](5-Developer-Notes)
+[Developer Notes](5-Developer-Notes >)
 
